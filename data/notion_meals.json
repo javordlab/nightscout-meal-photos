@@ -1,12 +1,12 @@
 [
   {
     "id": "42985ec7-0668-81e0-ad22-e4e4b82f0162",
-    "title": "Lunch: a plate of prosciutto, about five slices, with one single-serve Kirkland Signature Organic Hummus cup and one large carrot cut into about seven sticks, one small sealed sachet of Obando Picos Utreranos (picos camperos), and a small pink grapefruit cut in half, both halves beside the plate, with a glass of water. Photo with no caption (she sent a single dash), so everything is read from the photo. In the photo: a white plate with a red and black rim line on the blue and yellow floral placemat on the glass table; the hummus cup opened and full with a swirl; prosciutto in loose folds across the lower half of the plate, one slice draping off toward the card; carrot sticks at the left; the picos sachet lying on the plate; two grapefruit halves at the right, pink flesh with a few seeds; a glass of water at the top. COUNTED: carrot sticks seven, one large carrot's worth; prosciutto at least four distinct slices with loose fat-edged pieces, about five, a pile partly overlapping so not certain; the picos sachet is sealed, costed as eaten since it sits on her plate; both grapefruit halves fully in frame, so counted (her own count would govern). EXCLUDED: the water, the placemat, the card, her lap and the glass tabletop. PORTIONS: AAA card lying FACE DOWN (back side, the road-service number; no name readable), so the photo is linked normally; card long edge about 325 px, apparent aspect about 1.8, so cos θ = 1.586 / 1.8 = 0.88, θ about 28° (a useful angle), scale about 3.8 px/mm at the card. The food sits further back than the card, so sizes read at card scale were pulled up: the grapefruit halves measure about 260 px across, about 68 mm raw, corrected to roughly 8 to 9 cm, a small grapefruit, about 170 g of flesh for the two halves. The carrot sticks run about 6 to 10 cm, about 70 g together. LEFTOVER MATCH: the hummus cup is the same 71 g Kirkland single-serve cup as the 2026-11-13 13:58 and 2026-09-25 17:30 rows, at its label figures; the picos sachet is the same si…",
+    "title": "Lunch: a plate of prosciutto, two slices by her count, with one single-serve Kirkland Signature Organic Hummus cup and one large carrot cut into about seven sticks, one small sealed sachet of Obando Picos Utreranos (picos camperos), and a small pink grapefruit cut in half, both halves beside the plate, with a glass of water. ⭐ HER OWN STATED COUNT at 14:40, a second message right after the photo (whose caption was a single dash): 2 slices of prosciutto and humus. Her two slices used verbatim, replacing the photo count of about five (the loose overlapping folds read as more pieces than there were); her hummus confirms the cup. The carrots, picos and grapefruit are fully in frame and stay counted (her rule: in frame means she is eating it; the caption names what needs naming). ✏️ CORRECTED at 14:43 on her count: prosciutto about five slices → two; was 27 g protein, about 496 kcal, about 99 mg calcium, Pred 122-142. ✅ CONFIRMED by her at 14:44: Humus is a small individual serving from Costco and the prosciutto is only 2 slices — matches the 71 g Kirkland single-serve cup and the two slices already logged, so no figures changed. In the photo: a white plate with a red and black rim line on the blue and yellow floral placemat on the glass table; the hummus cup opened and full with a swirl; prosciutto in loose folds across the lower half of the plate, one slice draping off toward the card; carrot sticks at the left; the picos sachet lying on the plate; two grapefruit halves at the right, pink flesh with a few seeds; a glass of water at the top. COUNTED: carrot sticks seven, one large carrot's worth; prosciutto read from the photo as about five pieces in a partly overlapping pile, CORRECTED to her stated two slices; the picos sachet is sealed, costed as eaten since it sits on her plate; both grapefruit halves fully in frame, so counted (her own count would govern). EXCLUDED: the water, the placemat, the card, her lap and the glass tabletop. PORTIONS: AAA card lying FACE DO…",
     "type": "Lunch",
     "date": "2026-12-01T14:40:00.000-08:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-01/704789efda6c3a72.jpg",
     "carbs": 43,
-    "cals": 496,
+    "cals": 391,
     "delta": null,
     "peak": null
   },
@@ -18,8 +18,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-01/5d6ce72115cfa16e.jpg",
     "carbs": 66,
     "cals": 452,
-    "delta": null,
-    "peak": null
+    "delta": 120,
+    "peak": 219
   },
   {
     "id": "42985ec7-0668-8111-849e-ddc09ff0f5ad",
