@@ -7,8 +7,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-03/9b1e92a95aa13889.jpg",
     "carbs": 25,
     "cals": 105,
-    "delta": null,
-    "peak": null
+    "delta": 70,
+    "peak": 165
   },
   {
     "id": "42c85ec7-0668-8106-9dba-cdf4e17e1bf9",
@@ -18,8 +18,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-03/526a4a589d9cd3b5.jpg",
     "carbs": 52,
     "cals": 582,
-    "delta": null,
-    "peak": null
+    "delta": 78,
+    "peak": 165
   },
   {
     "id": "42b85ec7-0668-8119-939e-edab51370a34",
