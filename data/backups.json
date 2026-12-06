@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:50:02.847Z",
+  "lastUpdated": "2026-12-06T21:55:29.720Z",
   "serverTz": "America/Los_Angeles",
   "dbError": null,
   "tokenUsage": [
@@ -17,7 +17,7 @@
     }
   ],
   "database": {
-    "glucose": 75686,
+    "glucose": 75687,
     "notion": 6615
   },
   "syncHistory": [
@@ -168,15 +168,11 @@
     },
     {
       "date": "2026-12-06",
-      "glucose": 75686,
+      "glucose": 75687,
       "notion": 6615
     }
   ],
   "glucoseTrend": [
-    {
-      "t": "2026-11-06T21:54:14.000Z",
-      "v": 127
-    },
     {
       "t": "2026-11-06T21:59:14.000Z",
       "v": 128
@@ -26488,6 +26484,10 @@
     {
       "t": "2026-12-06T21:49:46.000Z",
       "v": 110
+    },
+    {
+      "t": "2026-12-06T21:54:45.000Z",
+      "v": 114
     }
   ],
   "glucoseTrendError": null,
