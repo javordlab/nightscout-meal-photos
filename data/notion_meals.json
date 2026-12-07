@@ -18,8 +18,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-07/e138b8872bff0b90.jpg",
     "carbs": 8,
     "cals": 145,
-    "delta": null,
-    "peak": null
+    "delta": 63,
+    "peak": 177
   },
   {
     "id": "42f85ec7-0668-8126-b963-e76634f50df8",
@@ -29,8 +29,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-07/b0246975abd459fa.jpg",
     "carbs": 11,
     "cals": 124,
-    "delta": null,
-    "peak": null
+    "delta": 66,
+    "peak": 177
   },
   {
     "id": "42f85ec7-0668-812d-b3d5-ff151b499806",
@@ -5226,7 +5226,7 @@
   },
   {
     "id": "3ce85ec7-0668-8131-84f6-fb870315b109",
-    "title": "Dinner: a closed sandwich on two pieces of her seeded bread with sliced turkey and sliced avocado, a little green leaf showing at the back, on a white plate. NO CHEESE, exactly as she said at 18:35, and NO TOMATO OR OTHER SHARP INGREDIENT, exactly as advised at 18:33 — the plate matches the guidance point for point. CLASSIFIED DINNER BY THE HOUR RULE — 19:02 sits inside the 18:00 to 04:59 window — and NOT cumulative, the 16:34 sapote snack being two hours and twenty-eight minutes back, so the live 136 mg/dL Flat read at 18:59 is the anchor by rule. ��️ THAT ANCHOR IS HIGHER THAN HER USUAL PRE-DINNER FIGURE AND THE REASON IS KNOWN: she was 114 at 16:29 and the snack was predicted to peak 122-142 at 17:29, so 136 is the tail of that snack rather than a fasting baseline. It is used as the rule requires, but the prediction below inherits that elevation. HER TWO STATED WEIGHTS ARE USED VERBATIM AND OVERRIDE THE PHOTO: 70g of turkey at 15g protein, 2g carbs and 75 cal, and 64g of avocado at 1.3g protein, 5.5g carbs of which 4.3g is fibre, and 103 cal. ⭐ SHE WEIGHED BOTH FILLINGS UNPROMPTED, which is the second time today she has supplied real measures, and it removes the two components that photo geometry handles worst. Her weighed 64g of avocado is ABOVE her usual standing portion of about 35 to 40g of flesh, and the stated weight is taken over that prior without hesitation, since a measurement she made beats a rule of thumb about her habits. ✅ THE BREAD WAS THE ONE UNSTATED COMPONENT AND SHE CLOSED IT AT 19:10 IN HER OWN WORDS — my bread with the end piece on top — SO IT IS TWO PIECES OF HER LOAF #3, ONE ORDINARY SLICE BENEATH AND THE HEEL ABOVE, and the roll alternative that would have moved this row substantially is EXCLUDED rather than merely thought unlikely. It stays costed on the established constants of 41.2g per piece, giving 38g carbs, 8g protein and 240 cal, which is roughly 85 percent of the meal's carbohydrate and the reason the question was worth asking at …",
+    "title": "Dinner: a closed sandwich on two pieces of her seeded bread with sliced turkey and sliced avocado, a little green leaf showing at the back, on a white plate. NO CHEESE, exactly as she said at 18:35, and NO TOMATO OR OTHER SHARP INGREDIENT, exactly as advised at 18:33 — the plate matches the guidance point for point. CLASSIFIED DINNER BY THE HOUR RULE — 19:02 sits inside the 18:00 to 04:59 window — and NOT cumulative, the 16:34 sapote snack being two hours and twenty-eight minutes back, so the live 136 mg/dL Flat read at 18:59 is the anchor by rule. ⚠️ THAT ANCHOR IS HIGHER THAN HER USUAL PRE-DINNER FIGURE AND THE REASON IS KNOWN: she was 114 at 16:29 and the snack was predicted to peak 122-142 at 17:29, so 136 is the tail of that snack rather than a fasting baseline. It is used as the rule requires, but the prediction below inherits that elevation. HER TWO STATED WEIGHTS ARE USED VERBATIM AND OVERRIDE THE PHOTO: 70g of turkey at 15g protein, 2g carbs and 75 cal, and 64g of avocado at 1.3g protein, 5.5g carbs of which 4.3g is fibre, and 103 cal. ⭐ SHE WEIGHED BOTH FILLINGS UNPROMPTED, which is the second time today she has supplied real measures, and it removes the two components that photo geometry handles worst. Her weighed 64g of avocado is ABOVE her usual standing portion of about 35 to 40g of flesh, and the stated weight is taken over that prior without hesitation, since a measurement she made beats a rule of thumb about her habits. ✅ THE BREAD WAS THE ONE UNSTATED COMPONENT AND SHE CLOSED IT AT 19:10 IN HER OWN WORDS — my bread with the end piece on top — SO IT IS TWO PIECES OF HER LOAF #3, ONE ORDINARY SLICE BENEATH AND THE HEEL ABOVE, and the roll alternative that would have moved this row substantially is EXCLUDED rather than merely thought unlikely. It stays costed on the established constants of 41.2g per piece, giving 38g carbs, 8g protein and 240 cal, which is roughly 85 percent of the meal's carbohydrate and the reason the question was worth asking at …",
     "type": "Dinner",
     "date": "2026-08-31T19:02:00.000-07:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-08-31/ce15a2ae00a7f117.jpg",
