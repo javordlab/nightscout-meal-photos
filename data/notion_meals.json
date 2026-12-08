@@ -7,8 +7,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-08/29a980bdcf0a1f4d.jpg",
     "carbs": 43,
     "cals": 480,
-    "delta": null,
-    "peak": null
+    "delta": 21,
+    "peak": 181
   },
   {
     "id": "43085ec7-0668-81dc-b659-ee3df4859058",
@@ -18,8 +18,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-08/6891486e47d90917.jpg",
     "carbs": 23,
     "cals": 99,
-    "delta": null,
-    "peak": null
+    "delta": 73,
+    "peak": 189
   },
   {
     "id": "43085ec7-0668-811e-913c-cac080b7b851",
@@ -29,8 +29,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-08/8b814198c5289bfc.jpg",
     "carbs": 26,
     "cals": 178,
-    "delta": null,
-    "peak": null
+    "delta": 27,
+    "peak": 145
   },
   {
     "id": "43085ec7-0668-81c3-9227-f7d86540b47c",
@@ -40,19 +40,19 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-08/5d94c28025f7f008.jpg",
     "carbs": 5,
     "cals": 375,
-    "delta": null,
-    "peak": null
+    "delta": 26,
+    "peak": 150
   },
   {
     "id": "43085ec7-0668-81fe-924a-f34078f2abdf",
-    "title": "Dinner: the in-flight starter on the London flight, seared sesame-crusted tuna sliced over seaweed salad with pea shoots (the smear of creamy sauce beside it left uneaten), a small bowl of red and yellow cherry tomatoes with one small mozzarella ball and greens, and a bread roll with a little butter. Photo sent with no caption at 04:42 on 2026-12-08, after landing, in reply to her own offer at 04:40 to send the in-flight meals. ⭐ HER CORRECTION at 04:42 on 2026-12-08: I ate it all but the mayo. So everything in the photo was eaten, the roll and butter included, except the creamy sauce, which she calls mayo; the clinging teaspoon first costed for it (0.3 g carb, about 25 kcal, about 1 mg calcium) is removed. The first draft read 37 g carb (37.3), 30 g protein, about 453 kcal, about 190 mg calcium, Pred 140-160; edited in place, not a new row. BACK-TIMED: she gave no time, so the row is placed at 18:50 Pacific from the CGM trace (113 at 18:51, rising from 19:01: 124 at 19:21, 139 at 19:51, peak 150 at 20:21, back to 88 by 21:21), the first rise of the flight; she can give the real time and the row moves. Host still on -08:00, so Pacific time, and Dinner by that hour; she sent it at 12:42 London time. In the photo: a white oval airline plate on a gray tray table; on it five slices of seared tuna, red centers with a black and white sesame crust, standing on green seaweed salad with pea shoots; to the left a smear of pale peach creamy sauce, read as an aioli, with a small red garnish drop (a tiny pepper or tomato, not costed, as she leaves peppers); behind, a wire basket holding one round crusty roll with dark flecks, a small white cup read as butter, and a white bowl of cherry tomatoes (seven pieces, counted, red and yellow, some halved) with one small white mozzarella ball and a few leaves; a cut-glass tumbler of water at the right. EXCLUDED: the water and the napkins. PORTIONS: no card in frame; the caprese bowl read as about 11 cm across (180 px), giving the roll ab…",
+    "title": "Dinner: the in-flight starter on the London flight, seared sesame-crusted tuna sliced over seaweed salad with pea shoots (the smear of creamy sauce beside it left uneaten), a small bowl of red and yellow cherry tomatoes with one small mozzarella ball and greens, and a bread roll with a little butter. Photo sent with no caption at 04:42 on 2026-12-08, after landing, in reply to her own offer at 04:40 to send the in-flight meals. �� HER CORRECTION at 04:42 on 2026-12-08: I ate it all but the mayo. So everything in the photo was eaten, the roll and butter included, except the creamy sauce, which she calls mayo; the clinging teaspoon first costed for it (0.3 g carb, about 25 kcal, about 1 mg calcium) is removed. The first draft read 37 g carb (37.3), 30 g protein, about 453 kcal, about 190 mg calcium, Pred 140-160; edited in place, not a new row. BACK-TIMED: she gave no time, so the row is placed at 18:50 Pacific from the CGM trace (113 at 18:51, rising from 19:01: 124 at 19:21, 139 at 19:51, peak 150 at 20:21, back to 88 by 21:21), the first rise of the flight; she can give the real time and the row moves. Host still on -08:00, so Pacific time, and Dinner by that hour; she sent it at 12:42 London time. In the photo: a white oval airline plate on a gray tray table; on it five slices of seared tuna, red centers with a black and white sesame crust, standing on green seaweed salad with pea shoots; to the left a smear of pale peach creamy sauce, read as an aioli, with a small red garnish drop (a tiny pepper or tomato, not costed, as she leaves peppers); behind, a wire basket holding one round crusty roll with dark flecks, a small white cup read as butter, and a white bowl of cherry tomatoes (seven pieces, counted, red and yellow, some halved) with one small white mozzarella ball and a few leaves; a cut-glass tumbler of water at the right. EXCLUDED: the water and the napkins. PORTIONS: no card in frame; the caprese bowl read as about 11 cm across (180 px), giving the roll ab…",
     "type": "Dinner",
     "date": "2026-12-07T18:50:00.000-08:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-08/648cba00b7297e73.jpg",
     "carbs": 37,
     "cals": 428,
-    "delta": null,
-    "peak": null
+    "delta": 35,
+    "peak": 150
   },
   {
     "id": "42f85ec7-0668-8141-b35f-c6f7f367a225",
@@ -62,8 +62,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-07/fc2ff81a67f4cb1e.jpg",
     "carbs": 33,
     "cals": 362,
-    "delta": null,
-    "peak": null
+    "delta": 67,
+    "peak": 169
   },
   {
     "id": "42f85ec7-0668-81ea-a290-c879ee25f328",
@@ -73,8 +73,8 @@
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-07/1bd6bc9d0ff1255c.jpg",
     "carbs": 14,
     "cals": 201,
-    "delta": null,
-    "peak": null
+    "delta": 63,
+    "peak": 169
   },
   {
     "id": "42f85ec7-0668-8169-a59b-ea12ebf5805e",
@@ -1530,7 +1530,7 @@
   },
   {
     "id": "41485ec7-0668-8169-a824-e2c8c926c1fe",
-    "title": "Dinner: one square puff pastry tart from her freezer, golden flaky layers with a raised border around a well of what looks like an apple filling (browned soft chunks), topped with a dollop of whipped cream, on a small cream-colored plate on the wooden table. ⭐ HER OWN WORDS at 19:58: Using your some old pastry from the freezer and whipped cream (read as: using up some old pastry). Pastry origin not stated (homemade or bought); costed as standard puff pastry. Filling not named: read as apple from its look, named in the reply so she can veto it; costed as soft-cooked apple with little added sugar (her homemade food is minimum-sugar), not asked about. COUNTED: one pastry square, one dollop of cream. No scale reference in frame; portions sized against the plate, assumed a 14 cm small dessert plate: its ellipse measures about 577 × 490 px, so cos θ = 0.85, a view about 32° off straight down, and 577 px / 140 mm = 4.12 px/mm across the frame. The pastry measures about 337 px across, about 8 cm, trimmed to about 7.5 to 8 cm because its top sits above the plate plane, with a puffed border about 2.5 cm tall; the cream dollop about 262 px across, about 6 cm, trimmed to about 5.8 cm, by about 2.5 cm high, a cap of (π/6) × 2.5 × (3 × 2.9² + 2.5²) ≈ 41 ml, about 3 tablespoons of whipped cream (from about 1.5 tablespoons of liquid cream, about 20 g). BUILD: puff pastry about 25 g baked, about 56 to 64 cm² of a standard sheet at about 0.42 g/cm², at Pepperidge Farm figures (170 kcal, 15 g carb, 3 g protein per 41 g) — 9.1 g carb, 1.8 g protein, about 104 kcal, about 3 mg calcium; apple filling about 25 g — 4.5 g carb, 0.1 g protein, about 20 kcal, about 2 mg calcium; whipped heavy cream about 41 ml (about 20 g cream), little or no sugar — 1.0 g carb, 0.6 g protein, about 70 kcal, about 13 mg calcium. Totals about 15 g carb (14.6), 3 g protein (2.5), about 195 kcal (194). About 20 mg calcium (18); running total today about 415 of 1200. Calorie floor checked: 4 × 14.6 + 4 �� 2.5 = 6…",
+    "title": "Dinner: one square puff pastry tart from her freezer, golden flaky layers with a raised border around a well of what looks like an apple filling (browned soft chunks), topped with a dollop of whipped cream, on a small cream-colored plate on the wooden table. ⭐ HER OWN WORDS at 19:58: Using your some old pastry from the freezer and whipped cream (read as: using up some old pastry). Pastry origin not stated (homemade or bought); costed as standard puff pastry. Filling not named: read as apple from its look, named in the reply so she can veto it; costed as soft-cooked apple with little added sugar (her homemade food is minimum-sugar), not asked about. COUNTED: one pastry square, one dollop of cream. No scale reference in frame; portions sized against the plate, assumed a 14 cm small dessert plate: its ellipse measures about 577 × 490 px, so cos θ = 0.85, a view about 32° off straight down, and 577 px / 140 mm = 4.12 px/mm across the frame. The pastry measures about 337 px across, about 8 cm, trimmed to about 7.5 to 8 cm because its top sits above the plate plane, with a puffed border about 2.5 cm tall; the cream dollop about 262 px across, about 6 cm, trimmed to about 5.8 cm, by about 2.5 cm high, a cap of (π/6) × 2.5 × (3 × 2.9² + 2.5²) ≈ 41 ml, about 3 tablespoons of whipped cream (from about 1.5 tablespoons of liquid cream, about 20 g). BUILD: puff pastry about 25 g baked, about 56 to 64 cm² of a standard sheet at about 0.42 g/cm², at Pepperidge Farm figures (170 kcal, 15 g carb, 3 g protein per 41 g) — 9.1 g carb, 1.8 g protein, about 104 kcal, about 3 mg calcium; apple filling about 25 g — 4.5 g carb, 0.1 g protein, about 20 kcal, about 2 mg calcium; whipped heavy cream about 41 ml (about 20 g cream), little or no sugar — 1.0 g carb, 0.6 g protein, about 70 kcal, about 13 mg calcium. Totals about 15 g carb (14.6), 3 g protein (2.5), about 195 kcal (194). About 20 mg calcium (18); running total today about 415 of 1200. Calorie floor checked: 4 × 14.6 + 4 × 2.5 = 6…",
     "type": "Dinner",
     "date": "2026-11-09T19:58:00.000-08:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-11-09/a9321d2c7daee69a.jpg",
