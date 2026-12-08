@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-08T12:45:47.697Z",
-  "serverTz": "America/Los_Angeles",
+  "lastUpdated": "2026-12-08T12:55:56.034Z",
+  "serverTz": "Europe/London",
   "dbError": null,
   "tokenUsage": [
     {
@@ -17,43 +17,43 @@
     }
   ],
   "database": {
-    "glucose": 76149,
+    "glucose": 76151,
     "notion": 6648
   },
   "syncHistory": [
     {
       "date": "2026-11-09",
-      "glucose": 70088,
+      "glucose": 69993,
       "notion": 5970
     },
     {
       "date": "2026-11-10",
-      "glucose": 70371,
+      "glucose": 70277,
       "notion": 5999
     },
     {
       "date": "2026-11-11",
-      "glucose": 70659,
+      "glucose": 70563,
       "notion": 6039
     },
     {
       "date": "2026-11-12",
-      "glucose": 70942,
+      "glucose": 70849,
       "notion": 6059
     },
     {
       "date": "2026-11-13",
-      "glucose": 71227,
+      "glucose": 71131,
       "notion": 6079
     },
     {
       "date": "2026-11-14",
-      "glucose": 71514,
+      "glucose": 71419,
       "notion": 6111
     },
     {
       "date": "2026-11-15",
-      "glucose": 71800,
+      "glucose": 71705,
       "notion": 6142
     },
     {
@@ -93,94 +93,86 @@
     },
     {
       "date": "2026-11-23",
-      "glucose": 72082,
+      "glucose": 71986,
       "notion": 6338
     },
     {
       "date": "2026-11-24",
-      "glucose": 72370,
+      "glucose": 72274,
       "notion": 6359
     },
     {
       "date": "2026-11-25",
-      "glucose": 72658,
+      "glucose": 72562,
       "notion": 6382
     },
     {
       "date": "2026-11-26",
-      "glucose": 72946,
+      "glucose": 72850,
       "notion": 6406
     },
     {
       "date": "2026-11-27",
-      "glucose": 73231,
+      "glucose": 73137,
       "notion": 6431
     },
     {
       "date": "2026-11-28",
-      "glucose": 73518,
+      "glucose": 73422,
       "notion": 6454
     },
     {
       "date": "2026-11-29",
-      "glucose": 73806,
+      "glucose": 73710,
       "notion": 6481
     },
     {
       "date": "2026-11-30",
-      "glucose": 74094,
+      "glucose": 73998,
       "notion": 6505
     },
     {
       "date": "2026-12-01",
-      "glucose": 74380,
+      "glucose": 74285,
       "notion": 6523
     },
     {
       "date": "2026-12-02",
-      "glucose": 74665,
+      "glucose": 74570,
       "notion": 6544
     },
     {
       "date": "2026-12-03",
-      "glucose": 74947,
+      "glucose": 74857,
       "notion": 6563
     },
     {
       "date": "2026-12-04",
-      "glucose": 75232,
+      "glucose": 75138,
       "notion": 6581
     },
     {
       "date": "2026-12-05",
-      "glucose": 75520,
+      "glucose": 75424,
       "notion": 6608
     },
     {
       "date": "2026-12-06",
-      "glucose": 75807,
+      "glucose": 75712,
       "notion": 6626
     },
     {
       "date": "2026-12-07",
-      "glucose": 76094,
+      "glucose": 75998,
       "notion": 6648
     },
     {
       "date": "2026-12-08",
-      "glucose": 76149,
+      "glucose": 76151,
       "notion": 6648
     }
   ],
   "glucoseTrend": [
-    {
-      "t": "2026-11-08T12:49:11.000Z",
-      "v": 86
-    },
-    {
-      "t": "2026-11-08T12:54:11.000Z",
-      "v": 85
-    },
     {
       "t": "2026-11-08T12:59:12.000Z",
       "v": 87
@@ -26476,6 +26468,14 @@
     {
       "t": "2026-12-08T12:44:41.000Z",
       "v": 123
+    },
+    {
+      "t": "2026-12-08T12:49:39.000Z",
+      "v": 128
+    },
+    {
+      "t": "2026-12-08T12:54:41.000Z",
+      "v": 141
     }
   ],
   "glucoseTrendError": null,
