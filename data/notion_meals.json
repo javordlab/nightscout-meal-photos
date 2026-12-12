@@ -1,5 +1,16 @@
 [
   {
+    "id": "43485ec7-0668-81f2-94af-cb9d73de9b08",
+    "title": "Breakfast: half a scone with clotted cream and strawberry jam, one plum, and about 1 oz of cheese with two crackers, her first breakfast in Luxembourg. ⭐ HER OWN WORDS at 08:37, with a photo: 1/2 scone with cream and jam, 1 plum and about 1 oz cheese with 2 crackers. FRAMING: the photo shows only the scone half, cut side up, spread with red jam and topped with a large dollop of clotted cream, on a white plate beside a folded paper napkin; a yellowish item cut off at the left plate edge is a corner item, ignored. The plum, cheese and crackers are not in frame and are counted from her words. LEFTOVER MATCH: the scone with cream and jam is the same food as the 2026-12-11 17:12 lounge scone; composition carried over from that row and the 14:02 scone build, portion re-measured here (a different, hotel scone). PORTIONS: no card in frame; scaled from the folded napkin, taken as about 12.5 cm across, giving a scone half about 9 cm across and 2.5 cm tall, read as about 45 g; the cream dollop about 6 by 5 cm and 1.5 cm deep, about 30 g, about two tablespoons; jam a layer under it, about one tablespoon, about 18 g. BUILD: half scone 45 g, about 24 g carb, 3 g protein, about 160 kcal, about 65 mg calcium; clotted cream 30 g, about 0.7 g carb, 0.5 g protein, about 175 kcal, about 18 mg calcium; strawberry jam 18 g, about 12 g carb, about 45 kcal, about 2 mg calcium; one plum, no size given, taken as medium, about 66 g, about 7.5 g carb, 0.5 g protein, about 30 kcal, about 4 mg calcium; cheese 1 oz, her measure, type not given, taken as a semi-hard cheese like Gouda, 28 g, about 0.4 g carb, 7 g protein, about 105 kcal, about 200 mg calcium; two crackers, type not given, taken as plain crackers about 6 g each, about 8 g carb, 1 g protein, about 55 kcal, about 10 mg calcium. Totals about 53 g carb, 12 g protein, about 570 kcal, about 300 mg calcium. Calorie floor checked: 4 × 53 + 4 × 12 = 260, under 570. Running calcium for 2026-12-12 about 300 of 1200; calories for 2026-12-12 ab…",
+    "type": "Breakfast",
+    "date": "2026-12-12T08:37:00.000+00:00",
+    "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-12/c177b3e8fcba0b38.jpg",
+    "carbs": 53,
+    "cals": 570,
+    "delta": null,
+    "peak": null
+  },
+  {
     "id": "43385ec7-0668-8175-9cd5-cd8083477b7f",
     "title": "Snack: a small white plate of cut fresh fruit at the airport lounge, added to the 17:12 scone with clotted cream and jam [Cumulative Snack: 66g carbs total]. Photo sent with no caption. COUNTED, left to right across the plate: three pale honeydew chunks (one with a green rind edge), one cantaloupe chunk, one pineapple chunk, two white dragon fruit cubes with black seeds, one blueberry and one black grape; a darker shape beside the grape may be a second grape partly hidden, not counted (about 1 g carb if it is). Eight pieces in all, every one fully in frame. A fork with scone crumbs rests on the plate rim; it is not food. LEFTOVER MATCH: none; no fruit plate like this in the 7-day digest. PORTIONS: no card in frame; scaled from the blueberry at the plate level, taken as about 16 mm across, about 8.7 px per mm, giving chunks about 3 cm by 2.5 cm by 2 cm, read as about 18 g each after a small plane-offset trim for their tops sitting nearer the lens. About 130 g of fruit in all, roughly three-quarters of a cup. BUILD: honeydew 54 g, about 4.9 g carb, 0.5 g protein, about 19 kcal, about 3 mg calcium; cantaloupe 18 g, about 1.5 g carb, about 6 kcal, about 2 mg calcium; pineapple 18 g, about 2.4 g carb, about 9 kcal, about 2 mg calcium; dragon fruit 36 g, about 4.5 g carb, 0.4 g protein, about 20 kcal, about 3 mg calcium; one blueberry about 2 g and one black grape about 6 g, about 1.4 g carb together, about 5 kcal. Totals about 15 g carb, 1 g protein, about 59 kcal raised to 65 to clear the calorie floor (4 × 15 + 4 × 1 = 64), about 10 mg calcium. Running calcium for 2026-12-11 about 610 of 1200 (600 + 10); calories for 2026-12-11 about 2069 (2004 + 65). CUMULATIVE: eight minutes after the 17:12 scone, inside the 1-hour window, so the same Snack sitting; columns carry only this fruit; sitting totals 66 g carb (51 + 15), 6 g protein. No 💊 line: Snack, and a cumulative follow-up. Restriction watch as on the 17:12 row: the Coach praises the fruit for itself, never as a swa…",
     "type": "Snack",
@@ -10649,7 +10660,7 @@
   },
   {
     "id": "36885ec7-0668-81bc-a25f-d48d29a2ed3e",
-    "title": "Breakfast (second, post-heavy gardening): open-faced sandwich — 1 slice bread + cheese slice + jamón cocido (BG: 149 mg/dL Flat) (Pred: 196-206 mg/dL @ 1:06 PM) (Protein: 27g | Carbs: ~16g | Cals: ~245) [Coach: Post-gardening open-face 🥪 — ~27g protein from cheese + ham anchors well, only ~16g carbs from 1 slice. Note: jamón cocido brings cured meat back in. BG starting at 149 narrows the window, but the modest carbs help keep the spike manageable.]",
+    "title": "Breakfast (second, post-heavy gardening): open-faced sandwich — 1 slice bread + cheese slice + jamón cocido (BG: 149 mg/dL Flat) (Pred: 196-206 mg/dL @ 1:06 PM) (Protein: 27g | Carbs: ~16g | Cals: ~245) [Coach: Post-gardening open-face �� — ~27g protein from cheese + ham anchors well, only ~16g carbs from 1 slice. Note: jamón cocido brings cured meat back in. BG starting at 149 narrows the window, but the modest carbs help keep the spike manageable.]",
     "type": "Breakfast",
     "date": "2026-05-22T11:39:00.000+02:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-05-22/21347f54136152f2.jpg",
@@ -11661,7 +11672,7 @@
   },
   {
     "id": "35e85ec7-0668-811a-bd18-ff7b4271d3db",
-    "title": "Lunch: Grilled puerros (leeks) with diced pepper vinaigrette and a dollop of romesco-style sauce (BG: 125 mg/dL Flat) (Pred: 126-136 mg/dL @ 4:09 PM) (Protein: 2g | Carbs: ~9g | Cals: ~100) [Coach: Elegant little starter 🌱 ��� grilled leeks bring sweet, mellow flavor with very little carb impact. The romesco adds a lovely punch. A perfect opener; just make sure something with protein follows.]  [id:6bb7444c]",
+    "title": "Lunch: Grilled puerros (leeks) with diced pepper vinaigrette and a dollop of romesco-style sauce (BG: 125 mg/dL Flat) (Pred: 126-136 mg/dL @ 4:09 PM) (Protein: 2g | Carbs: ~9g | Cals: ~100) [Coach: Elegant little starter 🌱 — grilled leeks bring sweet, mellow flavor with very little carb impact. The romesco adds a lovely punch. A perfect opener; just make sure something with protein follows.]  [id:6bb7444c]",
     "type": "Lunch",
     "date": "2026-05-01T14:16:00.000+02:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-05-01/0e704a0a7ae79b81.jpg",
