@@ -1,5 +1,16 @@
 [
   {
+    "id": "43985ec7-0668-8149-aefc-ff45fb921379",
+    "title": "Dinner: a third of a two-handled cup of thick yellow-tan legume soup with whole round legumes (read as pea soup, possibly chickpea) and a dollop of herbed sour cream on top, at a cellar-style restaurant in Rothenburg (rough wooden table, white stone wall). ⭐ HER OWN WORDS at 18:52, with a photo: 1/3 of the soup. Her stated fraction governs: one third of the cup shown. The cup sits mid-table toward the diner opposite, so it reads as a shared soup (as with the 2026-12-14 Colmar pea soup she also logged as 1/3). COUNTED: one third of the soup and its sour-cream dollop. NOT COUNTED: the piece of dark rye-style bread on the saucer (her words name only the soup; about 13 g carb, 70 kcal if she had it; the reply says it was left out so she can veto). EXCLUDED: the small pretzel snacks on a silver tray clipped at the right edge, the drink glass base at the bottom left, her phone. LEFTOVER MATCH: none (different restaurant from the 12-14 soup). PORTIONS: no card in frame; scaled from the tablespoon on the saucer (taken at about 19 cm), the cup about 12.5 cm across, filled to about 1.5 cm below the rim, about 400 ml full, so a third is about 130 ml (about half a cup). BUILD: thick German pea soup about 10 g carb, 4.5 g protein, 75 kcal per 100 ml, so about 13 g carb, 6 g protein, 98 kcal; a third of the sour-cream dollop about 10 g, about 20 kcal; total about 13 g carb, 6 g protein, 120 kcal, about 30 mg calcium. Calorie floor checked: 4 × 13 + 4 × 6 = 76, under 120. MealType Dinner by the hour; not cumulative (the 16:43 mandarin is 2 hours earlier). BG: no CGM since 12-08; no fingerstick since 09:26, so BG Unknown and Pred Pending. MEDS: first Dinner row and no dinner Medication row today; Thursday, so Metformin 1000mg only (Vitamin D is Wednesday and Saturday); reminder sent. Calories today about 1235; calcium today about 510 of 1200. (BG: Unknown) (Pred: Pending) (Protein: 6g | Carbs: ~13g | Cals: ~120) [Coach: A cozy start to dinner on a cold evening 🍲 Pea soup brings f…",
+    "type": "Dinner",
+    "date": "2026-12-17T18:52:00.000+01:00",
+    "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-17/0f62a636ac77981e.jpg",
+    "carbs": 13,
+    "cals": 120,
+    "delta": null,
+    "peak": null
+  },
+  {
     "id": "43985ec7-0668-8128-89c4-d54e490fd513",
     "title": "Lunch: one whole unpeeled mandarin on the dark wood hotel table, added to the 15:42 pretzel, 16:32 yogurt and 16:35 cookie [Cumulative Lunch: 76g carbs total]. ⭐ HER OWN WORDS at 16:43, with a photo: Mandarin. COUNTED: the one mandarin in the center, counted as eaten (she photographs before eating). EXCLUDED by her framing rule: an empty curl of mandarin peel clipped at the bottom right corner (if it was a second mandarin of hers, about 11 g carb and 50 kcal more). LEFTOVER MATCH: none. PORTIONS: no card in frame; scaled from the white USB-C charger on the wall behind (taken at about 6 cm wide), the mandarin about 5.5 to 6 cm across, a medium mandarin at about 85 g whole. BUILD: per 100 g about 13.3 g carb, 0.8 g protein, 53 kcal, so about 11 g carb, 1 g protein, 50 kcal, about 30 mg calcium. Calorie floor checked: 4 × 11 + 4 × 1 = 48, under 50. Cumulative Lunch: 8 minutes after the 16:35 cookie (sitting about 76 g carb, 15 g protein, 423 kcal). BG: no CGM since 12-08; the 09:26 fingerstick is over seven hours old, so BG Unknown and Pred Pending. No meds line (continuation). Calories today about 1115; calcium today about 480 of 1200. (BG: Unknown) (Pred: Pending) (Protein: 1g | Carbs: ~11g | Cals: ~50) [Coach: A mandarin 🍊 Fresh fruit with a little fiber, plus some vitamin C while you shake off that cold. Light, juicy, and an easy way to finish the afternoon.]",
     "type": "Lunch",
@@ -10737,7 +10748,7 @@
   },
   {
     "id": "36c85ec7-0668-81b5-8684-ebb4b6e11c4c",
-    "title": "Dinner: whole-grain toast with liver pâté, jamón serrano slices, and a whole nectarine (BG: 100 mg/dL Flat) (Pred: 128-138 mg/dL @ 10:27 PM) (Protein: 18g | Carbs: ~27g | Cals: ~320) [Coach: Light Spanish dinner 🍑 — pâté toast + jamón (~13g protein), nectarine for fresh fruit, ~27g carbs. Jamón is today's 1× cured-meat allowance, on-target. Heads-up: pâté twice today plus jamón makes for a processed-meat-heavy evening. Otherwise BG's been beautifully steady all day.]",
+    "title": "Dinner: whole-grain toast with liver pâté, jamón serrano slices, and a whole nectarine (BG: 100 mg/dL Flat) (Pred: 128-138 mg/dL @ 10:27 PM) (Protein: 18g | Carbs: ~27g | Cals: ~320) [Coach: Light Spanish dinner 🍑 — pâté toast + jamón (~13g protein), nectarine for fresh fruit, ~27g carbs. Jamón is today's 1× cured-meat allowance, on-target. Heads-up: p��té twice today plus jamón makes for a processed-meat-heavy evening. Otherwise BG's been beautifully steady all day.]",
     "type": "Dinner",
     "date": "2026-05-26T21:11:00.000+02:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-05-26/228a335656b2090b.jpg",
@@ -12739,7 +12750,7 @@
   },
   {
     "id": "35e85ec7-0668-81d1-8d75-dc1ddd08d640",
-    "title": "Dinner: Leftover homemade pappardelle Bolognese with shredded cheddar, braised pork rib, and dill pickle slices (BG: 117 mg/dL Flat) (Pred: 164-174 mg/dL @ 7:59 PM) (Protein: 44g | Carbs: ~44g | Cals: ~675) [Coach: Leftovers done right ��� the homemade pasta carries familiar carbs but ~44g of protein from the pork rib and Bolognese plus the fat from the cheese will slow absorption considerably. Pickles add a probiotic touch with virtually no sugar. Hearty and well-balanced.]  [id:677d358d]",
+    "title": "Dinner: Leftover homemade pappardelle Bolognese with shredded cheddar, braised pork rib, and dill pickle slices (BG: 117 mg/dL Flat) (Pred: 164-174 mg/dL @ 7:59 PM) (Protein: 44g | Carbs: ~44g | Cals: ~675) [Coach: Leftovers done right — the homemade pasta carries familiar carbs but ~44g of protein from the pork rib and Bolognese plus the fat from the cheese will slow absorption considerably. Pickles add a probiotic touch with virtually no sugar. Hearty and well-balanced.]  [id:677d358d]",
     "type": "Dinner",
     "date": "2026-04-14T18:43:00.000-07:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-04-14/b35931c9cdf908e7.jpg",
