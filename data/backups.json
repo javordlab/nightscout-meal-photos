@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T03:20:13.035Z",
+  "lastUpdated": "2026-12-19T03:20:13.623Z",
   "serverTz": "Europe/Madrid",
   "dbError": null,
   "tokenUsage": [
@@ -18,14 +18,9 @@
   ],
   "database": {
     "glucose": 76208,
-    "notion": 6951
+    "notion": 6986
   },
   "syncHistory": [
-    {
-      "date": "2026-11-19",
-      "glucose": 71921,
-      "notion": 6242
-    },
     {
       "date": "2026-11-20",
       "glucose": 71921,
@@ -164,12 +159,17 @@
     {
       "date": "2026-12-17",
       "glucose": 76208,
-      "notion": 6951
+      "notion": 6952
     },
     {
       "date": "2026-12-18",
       "glucose": 76208,
-      "notion": 6951
+      "notion": 6986
+    },
+    {
+      "date": "2026-12-19",
+      "glucose": 76208,
+      "notion": 6986
     }
   ],
   "glucoseTrend": [
@@ -17325,6 +17325,20 @@
   "glucoseTrendError": null,
   "backups": [
     {
+      "filename": "health_ssot-2026-12-19.sql.gz",
+      "type": "Daily",
+      "size": "4415.22 KB",
+      "created": "2026-12-19T03:20:02.786Z",
+      "path": "daily/health_ssot-2026-12-19.sql.gz"
+    },
+    {
+      "filename": "2026-12-19.sql.gz",
+      "type": "Daily",
+      "size": "4018.61 KB",
+      "created": "2026-12-19T03:20:02.203Z",
+      "path": "daily/2026-12-19.sql.gz"
+    },
+    {
       "filename": "health_ssot-2026-12-18.sql.gz",
       "type": "Daily",
       "size": "4392.66 KB",
@@ -17491,20 +17505,6 @@
       "size": "3390.29 KB",
       "created": "2026-11-23T12:20:01.959Z",
       "path": "weekly/2026-w48.sql.gz"
-    },
-    {
-      "filename": "health_ssot-2026-w47.sql.gz",
-      "type": "Weekly",
-      "size": "3843.75 KB",
-      "created": "2026-11-16T12:20:02.067Z",
-      "path": "weekly/health_ssot-2026-w47.sql.gz"
-    },
-    {
-      "filename": "2026-w47.sql.gz",
-      "type": "Weekly",
-      "size": "3220.33 KB",
-      "created": "2026-11-16T12:20:01.510Z",
-      "path": "weekly/2026-w47.sql.gz"
     }
   ]
 }
