@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T03:20:13.020Z",
+  "lastUpdated": "2026-12-21T03:20:13.196Z",
   "serverTz": "Europe/Madrid",
   "dbError": null,
   "tokenUsage": [
@@ -18,14 +18,9 @@
   ],
   "database": {
     "glucose": 76208,
-    "notion": 7010
+    "notion": 7039
   },
   "syncHistory": [
-    {
-      "date": "2026-11-21",
-      "glucose": 71921,
-      "notion": 6287
-    },
     {
       "date": "2026-11-22",
       "glucose": 71921,
@@ -169,7 +164,12 @@
     {
       "date": "2026-12-20",
       "glucose": 76208,
-      "notion": 7010
+      "notion": 7039
+    },
+    {
+      "date": "2026-12-21",
+      "glucose": 76208,
+      "notion": 7039
     }
   ],
   "glucoseTrend": [
@@ -17325,6 +17325,34 @@
   "glucoseTrendError": null,
   "backups": [
     {
+      "filename": "health_ssot-2026-w52.sql.gz",
+      "type": "Weekly",
+      "size": "4448.99 KB",
+      "created": "2026-12-21T03:20:02.572Z",
+      "path": "weekly/health_ssot-2026-w52.sql.gz"
+    },
+    {
+      "filename": "health_ssot-2026-12-21.sql.gz",
+      "type": "Daily",
+      "size": "4448.99 KB",
+      "created": "2026-12-21T03:20:02.524Z",
+      "path": "daily/health_ssot-2026-12-21.sql.gz"
+    },
+    {
+      "filename": "2026-w52.sql.gz",
+      "type": "Weekly",
+      "size": "4060.05 KB",
+      "created": "2026-12-21T03:20:01.931Z",
+      "path": "weekly/2026-w52.sql.gz"
+    },
+    {
+      "filename": "2026-12-21.sql.gz",
+      "type": "Daily",
+      "size": "4060.05 KB",
+      "created": "2026-12-21T03:20:01.877Z",
+      "path": "daily/2026-12-21.sql.gz"
+    },
+    {
       "filename": "health_ssot-2026-12-20.sql.gz",
       "type": "Daily",
       "size": "4429.49 KB",
@@ -17449,20 +17477,6 @@
       "size": "3906.88 KB",
       "created": "2026-12-13T04:20:01.897Z",
       "path": "daily/2026-12-13.sql.gz"
-    },
-    {
-      "filename": "health_ssot-2026-12-12.sql.gz",
-      "type": "Daily",
-      "size": "4265.29 KB",
-      "created": "2026-12-12T04:20:02.423Z",
-      "path": "daily/health_ssot-2026-12-12.sql.gz"
-    },
-    {
-      "filename": "2026-12-12.sql.gz",
-      "type": "Daily",
-      "size": "3885.22 KB",
-      "created": "2026-12-12T04:20:01.848Z",
-      "path": "daily/2026-12-12.sql.gz"
     },
     {
       "filename": "health_ssot-2026-w50.sql.gz",
