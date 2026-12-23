@@ -1,5 +1,16 @@
 [
   {
+    "id": "43f85ec7-0668-815f-99f9-e41500fd239c",
+    "title": "Lunch: a ham and cheese sandwich on two slices of seeded whole-grain sandwich bread with green leaf lettuce and tomato, cut in two halves and wrapped in foil, eaten in the car on the way to León. PHOTO ONLY, NO CAPTION, at 14:58; this is the sandwich she announced at 14:24. In the photo, in opened aluminum foil: the back half standing cut-side toward the lens showing (top to bottom) bread, a pale-yellow cheese layer, green leaf lettuce, tomato slices, folded pink cooked ham, bread; the front half lying flat with two bites already taken from its right edge, cheese and lettuce showing along its side, a tomato slice edge at the right. No spread visible, none counted. COUNTED: bread two slices (one per half, top and bottom); halves two. LEFTOVER MATCH: the whole sandwich is the same build as the 2026-12-22 13:25 lunch (id 9bc230b5), same seeded whole-grain loaf (2026-12-21 09:36, id d08f332d), same cooked ham, cheese, lettuce and tomato; composition and the original pre-leftover build carried over: bread 80 g about 33 g carb, 9 g protein, 225 kcal, 50 mg calcium; ham about 60 g (four thin folded slices; several folded layers visible in the back half) about 0.6 g carb, 12 g protein, 63 kcal, 5 mg calcium; cheese about 36 g (yesterday's two thin slices; one layer about 3 to 4 mm thick visible, consistent with two thin slices stacked, taken as two) 0 g carb, 9 g protein, 120 kcal, 270 mg calcium; lettuce about 30 g, 1 g carb, 5 kcal, 10 mg calcium; tomato about 45 g, 1.8 g carb, 8 kcal, 5 mg calcium. PORTIONS: no card in frame; the bread slices are the same loaf at about 12 by 12 cm, read as full slices with crusts on, so the loaf's known slice weight governs; photo is close and oblique in the car, no reliable ruler beyond the slice itself. Two bites taken before the photo are part of this sandwich, not extra. Yesterday she left about 35 g of crust; nothing left is stated today, so the whole sandwich is logged; if she leaves some, correct then. Totals about 36 g carb, 31 …",
+    "type": "Lunch",
+    "date": "2026-12-23T14:58:00.000+01:00",
+    "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-12-23/f16cf07cbf87004d.jpg",
+    "carbs": 36,
+    "cals": 420,
+    "delta": null,
+    "peak": null
+  },
+  {
     "id": "43f85ec7-0668-818a-9350-f499482924b9",
     "title": "Breakfast: one 125 g pot of Danone plain yogurt (Danone Natural, label reads Aporte diario de nutrientes esenciales), lid off with a little whey on top, and a bowl of cubed papaya, at home in Asturias before the drive to León. PHOTO ONLY, NO CAPTION, at 10:53; this is the yogurt she said at 19:15 last night she would have today. In the photo, on the bamboo board: the yogurt pot and the same green-and-white patterned bowl with blue floral outside and red rim as last night's papaya. EXCLUDED: crumbs on the board at the lower left (origin not stated, nothing to cost) and a white plate with a red-and-yellow round fruit cut off by the top-right corner of the frame (corner item, ignored per framing rule). COUNTED: papaya at least twelve pieces visible, counted, more hidden below. LEFTOVER MATCH: the papaya is the same fruit as the 2026-12-22 18:59 dinner (id 1599dcde), composition carried over at per-100 g about 11 g carb, 0.5 g protein, 43 kcal, 20 mg calcium; portion re-measured. PORTIONS: no card in frame; the yogurt pot used as the ruler, taken as about 7 cm across the lip (about 380 px), giving the bowl rim (about 660 px at the same depth) about 12 cm across, matching last night's read; view oblique, rim ellipse 425 by 660 px so about 50 degrees from straight down. Pieces about 3 cm on a side. Bowl capacity about 350 to 375 ml; today the fruit is heaped above the rim in the middle (last night it sat below the rim at the far side), so about 430 ml gross at about 55 percent packing for cut fruit: about 230 g papaya, roughly a heaped cup and a half. BUILD: yogurt costed from typical Danone Natural whole plain figures (not read from this pot): about 6 g carb, 5 g protein, 75 kcal, about 170 mg calcium; papaya 230 g about 25 g carb (about 4 g of it fiber), 1 g protein, 100 kcal, about 45 mg calcium. Totals about 31 g carb, 6 g protein, about 175 kcal, about 215 mg calcium. Calorie floor checked: 4 x 31 + 4 x 6 = 148, under 175. MealType: Breakfast by the hour (10:53); no…",
     "type": "Breakfast",
@@ -8196,7 +8207,7 @@
   },
   {
     "id": "3a785ec7-0668-818b-9420-cf8cfd7829a3",
-    "title": "Dinner: leftover braised baby bok choy, shiitake mushrooms, and carrots topped with a soft-cooked egg (BG: 138 mg/dL Flat) (Pred: 149-169 mg/dL @ 8:33 PM) (Protein: 8g | Carbs: ~8g | Cals: ~150) [Cumulative Dinner: 24g carbs total] [Coach: There's the protein anchor, right on cue 🍳 ��� egg over those restaurant veggies is a genuinely clever leftover remix. Dinner sits at a friendly ~24g carbs with the naan, light and balanced after a big gardening day. Well played.]",
+    "title": "Dinner: leftover braised baby bok choy, shiitake mushrooms, and carrots topped with a soft-cooked egg (BG: 138 mg/dL Flat) (Pred: 149-169 mg/dL @ 8:33 PM) (Protein: 8g | Carbs: ~8g | Cals: ~150) [Cumulative Dinner: 24g carbs total] [Coach: There's the protein anchor, right on cue 🍳 — egg over those restaurant veggies is a genuinely clever leftover remix. Dinner sits at a friendly ~24g carbs with the naan, light and balanced after a big gardening day. Well played.]",
     "type": "Dinner",
     "date": "2026-07-23T19:28:00.000-07:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-07-23/af0f9b1c62439b2d.jpg",
@@ -9505,7 +9516,7 @@
   },
   {
     "id": "38885ec7-0668-813c-a53c-c7089a7bc30e",
-    "title": "Lunch: seafood paella rice with lobster (portion shown) (BG: 152 mg/dL Flat) (Pred: 178-198 mg/dL @ 4:56 PM) (Protein: 15g | Carbs: ~22g | Cals: ~170) [Cumulative Lunch: 75g carbs total] [Coach: What a seafood spread — mussels, squid, now paella with lobster, easily ~48g of protein, which is fantastic. 🦞 The paella rice pushes lunch to ~75g carbs though, so this is the meal where a 15-20 min walk really earns its keep and keeps the afternoon peak in check.]",
+    "title": "Lunch: seafood paella rice with lobster (portion shown) (BG: 152 mg/dL Flat) (Pred: 178-198 mg/dL @ 4:56 PM) (Protein: 15g | Carbs: ~22g | Cals: ~170) [Cumulative Lunch: 75g carbs total] [Coach: What a seafood spread — mussels, squid, now paella with lobster, easily ~48g of protein, which is fantastic. �� The paella rice pushes lunch to ~75g carbs though, so this is the meal where a 15-20 min walk really earns its keep and keeps the afternoon peak in check.]",
     "type": "Lunch",
     "date": "2026-06-23T15:41:00.000+02:00",
     "photo": "https://javordlab.github.io/nightscout-meal-photos/uploads/2026-06-23/2cc7e98ee5dbd2fa.jpg",
